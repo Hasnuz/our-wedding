@@ -12,7 +12,6 @@ import { PeopleSection } from "@/components/PeopleSection";
 import { FooterSection } from "@/components/FooterSection";
 import { SiteLoadingComponent } from "@/components/SiteLoadingComponent";
 import { weddingData } from "@/data/weddingData";
-import { FamilySection } from "@/components/FamilySection";
 
 
 export default function Home() {
@@ -124,7 +123,6 @@ export default function Home() {
           {/* <GallerySection /> */}
           <WeddingEventSection />
           <ReceptionEventSection />
-          <FamilySection />
           {/* <PeopleSection /> */}
           <FooterSection />
         </div>

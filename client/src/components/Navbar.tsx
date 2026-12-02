@@ -11,7 +11,6 @@ const NAV_ITEMS = [
   // { label: "Gallery", href: "#gallery" },
   { label: "Nikkah", href: "#nikkah" },
   { label: "Wedding", href: "#wedding" },
-  { label: "Family", href: "#family" },
   // { label: "People", href: "#people" },
 ];
 
