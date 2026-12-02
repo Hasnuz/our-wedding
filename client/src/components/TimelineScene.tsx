@@ -93,15 +93,6 @@ export function TimelineSceneComponent({ scene, index }: TimelineSceneProps) {
           </div>
         </div>
       </div>
-      
-      {/* Scroll hint for first scene */}
-      {index === 0 && (
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce md:hidden">
-          <div className="flex items-center gap-2 text-muted-foreground text-sm">
-            <span>Scroll down :)</span>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

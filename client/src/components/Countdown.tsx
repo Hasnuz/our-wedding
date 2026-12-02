@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { differenceInSeconds, differenceInDays, differenceInHours, differenceInMinutes } from "date-fns";
+import { differenceInSeconds } from "date-fns";
 import { cn } from "@/lib/utils";
 
 interface CountdownProps {
@@ -35,13 +35,10 @@ export function Countdown({ targetDate, className }: CountdownProps) {
   }, [targetDate]);
 
   return (
-    <div className={cn("flex items-center justify-center space-x-2 sm:space-x-4 md:space-x-8 lg:space-x-12", className)}>
+    <div role="timer" aria-label="Time until our Nikkah" className={cn("mx-auto grid w-full max-w-sm grid-cols-4 gap-2 sm:gap-3", className)}>
       <TimeBox value={timeLeft.days} label="Days" />
-      <div className="text-primary/10 text-lg sm:text-xl font-light pt-2">:</div>
       <TimeBox value={timeLeft.hours} label="Hrs" />
-      <div className="text-primary/10 text-lg sm:text-xl font-light pt-2">:</div>
       <TimeBox value={timeLeft.minutes} label="Min" />
-      <div className="text-primary/10 text-lg sm:text-xl font-light pt-2">:</div>
       <TimeBox value={timeLeft.seconds} label="Sec" />
     </div>
   );
@@ -49,14 +46,13 @@ export function Countdown({ targetDate, className }: CountdownProps) {
 
 function TimeBox({ value, label }: { value: number; label: string }) {
   return (
-    <div className="flex flex-col items-center">
-      <div className="flex items-center justify-center min-w-[3rem] sm:min-w-[4rem] md:min-w-[5rem] lg:min-w-[6rem]">
-        <span className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-display font-light text-primary/80">
+    <div className="flex min-w-0 flex-col items-center rounded-xl border border-primary/10 bg-white px-1 py-3">
+      <div className="flex items-center justify-center">
+        <span className="text-3xl sm:text-4xl font-display font-medium tabular-nums leading-none text-primary">
           {String(value).padStart(2, "0")}
         </span>
       </div>
-      <div className="mt-2 sm:mt-3 md:mt-4 h-[1px] w-3 sm:w-4 bg-primary/20" />
-      <span className="mt-2 sm:mt-3 text-[9px] sm:text-[10px] md:text-xs uppercase tracking-[0.2em] sm:tracking-[0.3em] text-muted-foreground/60 font-medium">
+      <span className="mt-2 text-sm text-stone-600">
         {label}
       </span>
     </div>

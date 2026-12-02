@@ -52,7 +52,7 @@ export function WeddingEventSection() {
             <div className="grid grid-cols-1 lg:grid-cols-2">
               
               {/* Left Column - Venue & Navigation */}
-              <div className="relative bg-gradient-to-br from-rose-600 via-pink-600 to-rose-700 p-8 lg:p-10 flex flex-col justify-between min-h-[400px]">
+              <div className="relative bg-gradient-to-br from-rose-600 via-pink-600 to-rose-700 p-8 lg:p-10 flex flex-col justify-between lg:min-h-[400px]">
                 {/* Decorative elements */}
                 <div className="absolute top-0 right-0 w-40 h-40 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2" />
                 <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2" />

@@ -7,20 +7,20 @@ export function CoupleSection() {
     <section id="couple" className="min-h-screen bg-white relative overflow-hidden">
       
       {/* Top Section - Couple Photo Left, Title Right */}
-      <div className="grid lg:grid-cols-2 min-h-[50vh] lg:min-h-[60vh]">
+      <div className="grid lg:grid-cols-2 items-center gap-4 lg:gap-0 pt-6 lg:pt-10">
         {/* Left - Couple Photo */}
         <motion.div 
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1, ease: "easeOut" }}
-          className="relative h-[50vh] lg:h-auto flex items-center justify-center px-6 sm:px-8 lg:px-12"
+          className="relative flex items-center justify-center px-6 sm:px-8 lg:px-12"
         >
           <div className="w-full max-w-md lg:max-w-lg">
             <img 
               src={weddingData.couple.photoWithoutBg}
               alt={`${weddingData.groom.name} & ${weddingData.bride.name}`}
-              className="w-full h-auto max-h-[48vh] lg:max-h-[60vh] object-contain rounded-lg"
+              className="w-full h-auto max-h-[38vh] lg:max-h-[50vh] object-contain rounded-lg"
             />
           </div>
         </motion.div>
@@ -31,13 +31,13 @@ export function CoupleSection() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="flex items-center justify-center px-6 sm:px-8 lg:px-16 py-12 sm:py-16 lg:py-0"
+          className="flex items-center justify-center px-6 sm:px-8 lg:px-16 py-2 lg:py-6"
         >
           <div className="max-w-xl">
-            <div className="space-y-4 sm:space-y-6">
+            <div className="space-y-3 sm:space-y-4">
               <div className="h-px w-12 sm:w-20 bg-rose-500/40" />
               <h2 className="text-4xl sm:text-5xl lg:text-8xl font-display font-light text-gray-900 leading-tight sm:leading-none">
-                Meet<br />The Couple
+                Meet<span className="lg:hidden"> </span><br className="hidden lg:block" />The Couple
               </h2>
               <p className="text-base sm:text-lg text-gray-500 font-light tracking-wide">
                 Two souls destined to become one
@@ -48,7 +48,7 @@ export function CoupleSection() {
       </div>
 
       {/* Bottom Section - Groom & Bride Details */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-32">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 sm:pt-10 sm:pb-16 lg:py-20">
         
         {/* Groom Section */}
         <motion.div 
